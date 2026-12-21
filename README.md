@@ -48,4 +48,27 @@ The project uses a housing dataset to perform data analysis, explore patterns, a
 
 Data Analyst | Python | SQL | Power BI | Machine Learning
 
+## 📊 Model Performance
 
+The project uses a Linear Regression model with a Scikit-learn Pipeline.
+
+### Evaluation Metrics
+
+| Metric | Result |
+|---|---:|
+| R² Score | 0.6529 |
+| MAE | 970043.40 |
+| RMSE | 1324506.96 |
+
+### Model Configuration
+- Algorithm: Linear Regression
+- Train-Test Split: 80:20
+- Random State: 42
+- Numerical Scaling: StandardScaler
+- Categorical Encoding: OneHotEncoder
+
+### Visualization
+An Actual vs Predicted House Prices scatter plot is used to evaluate model predictions.
+
+### Conclusion
+The Linear Regression model achieved an R² score of approximately 0.653 on the test dataset. The results indicate that the model captures some variation in house prices, with scope for further improvement.
